@@ -20,8 +20,8 @@ To implement univariate Linear Regression to fit a straight line using least squ
 ```
 /*
 Program to implement univariate Linear Regression to fit a straight line using least squares.
-Developed by: KANIYAN P
-RegisterNumber: 212224060117
+Developed by: MOHAN M
+RegisterNumber: 212224060157
 */
 ```
 ```
